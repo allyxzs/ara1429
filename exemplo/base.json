@@ -1,0 +1,36 @@
+{
+  "power_supply_kw": 40,
+  "shielding_target_t_per_module": 120,
+  "modules": [
+    {
+      "name": "habitat",
+      "mass_kg": 12000,
+      "power_kw": 9,
+      "shielding_t": 110
+    },
+    {
+      "name": "lab",
+      "mass_kg": 9000,
+      "power_kw": 7,
+      "shielding_t": 120
+    },
+    {
+      "name": "greenhouse",
+      "mass_kg": 6000,
+      "power_kw": 8,
+      "shielding_t": 60
+    },
+    {
+      "name": "power_plant",
+      "mass_kg": 8000,
+      "power_kw": 3,
+      "shielding_t": 90
+    },
+    {
+      "name": "airlock",
+      "mass_kg": 4000,
+      "power_kw": 2,
+      "shielding_t": 120
+    }
+  ]
+}
